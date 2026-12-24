@@ -34,6 +34,9 @@ Currently learning cybersecurity, exploring offensive security concepts, and dev
 ![Hydra](https://img.shields.io/badge/Hydra-111111?style=for-the-badge&logo=key&logoColor=E53935)
 ![Dirb](https://img.shields.io/badge/Dirb-111111?style=for-the-badge&logo=search&logoColor=E53935)
 ![ExifTool](https://img.shields.io/badge/ExifTool-111111?style=for-the-badge&logo=image&logoColor=E53935)
+![aircrack-ng](https://img.shields.io/badge/aircrack--ng-111111?style=for-the-badge&logo=wifi&logoColor=E53935)
+![airodump-ng](https://img.shields.io/badge/airodump--ng-111111?style=for-the-badge&logo=radar&logoColor=E53935)
+![Metasploit](https://img.shields.io/badge/Metasploit-111111?style=for-the-badge&logo=metasploit&logoColor=E53935)
 
 **Version Control**
 
