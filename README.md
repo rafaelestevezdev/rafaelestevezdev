@@ -1,43 +1,52 @@
-# Hi there! I'm Rafael Estévez 👋
+# Hi, I'm Rafael Estevez
 
-**Systems Engineering Student** passionate about **Cloud Computing** and **Infrastructure**. Currently building my foundation in Microsoft Azure, Linux administration, and automation.
+**Computer Systems Engineering Student | Cybersecurity & Red Team Enthusiast**
 
----
-
-### 🎯 About Me & Current Focus
-
-- 🎓 Studying Systems Engineering.
-- 📖 Preparing for the **Microsoft Azure Fundamentals (AZ-900)** certification.
-- 🚀 Learning cloud architecture, scripting, and shell automation.
-- 💡 Seeking **Cloud / DevOps Internship** opportunities to learn and contribute.
+Currently learning cybersecurity, exploring offensive security concepts, and developing practical skills through hands-on labs.
 
 ---
 
-### 🛠️ Tech Stack
+### About Me
 
-#### Cloud & Operating Systems
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+- Computer Systems Engineering student.
+- Focused on Red Team and offensive security fundamentals.
+- Practicing through hands-on labs on TryHackMe.
+- Interested in networking, Linux, scripting, and security tools.
 
-#### Scripting & Programming
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/GNU_Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+### Tech Stack
 
-#### Version Control
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**Operating Systems**
+
+![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=E53935)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-111111?style=for-the-badge&logo=kalilinux&logoColor=E53935)
+![Windows](https://img.shields.io/badge/Windows-111111?style=for-the-badge&logo=windows&logoColor=E53935)
+![Windows Server](https://img.shields.io/badge/Windows_Server-111111?style=for-the-badge&logo=windows&logoColor=E53935)
+
+**Programming & Scripting**
+
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=E53935)
+![Bash](https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=E53935)
+
+**Security Tools**
+
+![Nmap](https://img.shields.io/badge/Nmap-111111?style=for-the-badge&logo=gnometerminal&logoColor=E53935)
+![Wireshark](https://img.shields.io/badge/Wireshark-111111?style=for-the-badge&logo=wireshark&logoColor=E53935)
+![Hydra](https://img.shields.io/badge/Hydra-111111?style=for-the-badge&logo=key&logoColor=E53935)
+![Dirb](https://img.shields.io/badge/Dirb-111111?style=for-the-badge&logo=search&logoColor=E53935)
+![ExifTool](https://img.shields.io/badge/ExifTool-111111?style=for-the-badge&logo=image&logoColor=E53935)
+
+**Version Control**
+
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=E53935)
 
 ---
 
-### 📂 Projects
+### Labs & Notes
 
-> 🚧 *Currently working on my first Cloud and Automation labs. Stay tuned!*
+Currently working on TryHackMe labs, documenting my learning process, and developing small scripts and practical projects.
 
----
+### Connect
 
-### 📫 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaelestevezd/)
-[![Portfolio](https://img.shields.io/badge/Website-121013?style=for-the-badge&logo=globe&logoColor=white)](TU_LINK_DE_PORTAFOLIO)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafaelestevezd@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=E53935)](https://www.linkedin.com/in/rafaelestevezd/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-111111?style=for-the-badge&logo=tryhackme&logoColor=E53935)](https://tryhackme.com/p/rafaelestevezd)
+[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=E53935)](mailto:rafaelestevezd@gmail.com)
